@@ -27,7 +27,7 @@ public class PraktikaB {
         // A (91-100), B (81-90), C (71-80), D(61-70), E (51-60),
         // F (0-50). 0-dan kiçik və 100-dən böyük ballar üçün “Yanlış bal” yazın
 
-        System.out.print("(0-100) arasi qiymet daxil edin!\n(0-100): ");
+        System.out.print("(0-100) arasi qiymet(bal) daxil edin!\n(0-100): ");
         int qiymet = scanner.nextInt();
 
         if (qiymet >= 91 && qiymet <= 100) {
@@ -96,17 +96,17 @@ public class PraktikaB {
 
         //ucuncu ise max la ferqli usul, evvelce birincini max teyin edib sonra diger ikisi ile buqayise edirik
 
-        int max = number1;
+        int max_ = number1;
         
-        if (number2 > max) {
-            max = number2;
+        if (number2 > max_) {
+            max_ = number2;
         }
 
-        if (number3 > max) {
-            max = number3;
+        if (number3 > max_) {
+            max_ = number3;
         }
 
-        System.out.println("En boyuk eded: " + max);
+        System.out.println("En boyuk eded: " + max_);
 
         System.out.println();
 
@@ -115,7 +115,7 @@ public class PraktikaB {
         //• Tapşırıq 4: İl daxil edin və onun uzun il olub-olmadığını yoxlayın.
         // Qayda: 4-ə bölünür və 100-ə bölünmür, və ya 400-ə bölünür.
 
-        System.out.println("Il daxil edin: ");
+        System.out.print("Il daxil edin: ");
         int il = scanner.nextInt();
 
         if (il % 4 == 0 && !(il % 100 == 0) || il % 400 == 0 ) { //il % 100 != 0 yazmaq olardi
