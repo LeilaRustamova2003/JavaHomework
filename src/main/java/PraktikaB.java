@@ -65,6 +65,7 @@ public class PraktikaB {
         System.out.print("Ucuncu ededi daxil edin: ");
         int number3 = scanner.nextInt();
 
+        //max deyisenini if-else if ile
         int max;
         if (number1 >= number2 && number1 >= number3){
             max = number1;
@@ -93,8 +94,10 @@ public class PraktikaB {
         }
 
 
-        //ucuncu ise max la ferqli usul
+        //ucuncu ise max la ferqli usul, evvelce birincini max teyin edib sonra diger ikisi ile buqayise edirik
 
+        int max = number1;
+        
         if (number2 > max) {
             max = number2;
         }
